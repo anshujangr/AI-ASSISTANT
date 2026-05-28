@@ -1,0 +1,15 @@
+# Virtual environments
+venv/
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Audio/temp
+temp_audio.wav
+
+# Other folders
+
+espeak-ng-data/
